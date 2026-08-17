@@ -1,3 +1,5 @@
+
+
 # pyFetch
 
 基于python的分布式爬虫
@@ -38,7 +40,7 @@ windows 下的 gevent 可能需要安装 Microsoft Visual C++ Compiler for Pytho
 
     python service.py
 
-客服端
+客户端
 
     python client.py
 
